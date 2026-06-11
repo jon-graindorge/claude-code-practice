@@ -5,5 +5,5 @@ with Claude Code.
 
 ## Goal
 
-The goal of this repo is to practice openning pull requests, reviewing diffs,
+The goal of this repo is to practice opening pull requests, reviewing diffs,
 and merging changes with Claude Code.
